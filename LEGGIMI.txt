@@ -1,0 +1,17 @@
+MONITOR CLIENTE — SEGUE GLI EVENTI VISIBILI ALL’OPERATORE
+
+AGGIORNAMENTO
+Chiudi il lettore, lasciando XTerminal aperto. Estrai lo ZIP e sostituisci i file nella cartella MonitorLocale attuale, mantenendo lo stesso percorso per l’avvio automatico. Riavvia AVVIA.cmd oppure AVVIA_SE_NON_ATTIVO.bat, poi premi Ctrl+F5 sulla pagina cliente http://127.0.0.1:8765. Nessuna nuova dipendenza.
+
+COLONNA SINISTRA
+Non scorre più autonomamente. Acquisisce solo le righe evento nell’area visibile della pagina operatore, tenendo conto anche dei contenitori con scorrimento interno e delle sovrapposizioni delle intestazioni.
+Quando scorri tu, cambia anche il gruppo di eventi mostrato al cliente. Quando ti fermi, la colonna resta ferma, salvo gli aggiornamenti delle quote.
+Nei mercati espansi acquisisce solo gli esiti visibili. Se non si vedono eventi sullo schermo operatore, lo indica senza riproporre quelli fuori vista.
+La lettura avviene ogni mezzo secondo: sincronizza i contenuti visibili, non copia il movimento al singolo pixel. Il layout resta adattato al monitor verticale.
+
+ALTRE FUNZIONI
+Carrello e dettaglio ticket mantengono lo scorrimento 5×. Restano sistemi con tutti i pronostici, stato/vincita in alto, animazioni di lettura, virtuali e corse.
+
+VERIFICHE E LIMITI
+Controllati con HTML e geometrie di prova: esclusione delle righe fuori vista, ritaglio dei riquadri interni, cambio del gruppo allo scroll e carrello invariato. Controllate le viste precedenti.
+La sincronizzazione con il Chromium reale resta da provare sul PC. Finestre con dimensioni diverse mostrano gli stessi eventi con disposizione differente; se il contenuto supera l’altezza cliente, resta scorribile manualmente.
